@@ -1,0 +1,21 @@
+[gd_scene load_steps=4 format=3 uid="uid://dk7t7qsijfp7y"]
+
+[ext_resource type="PackedScene" uid="uid://br2qlcu0cdoo6" path="res://scenes/parallax_background.tscn" id="1_sugp2"]
+[ext_resource type="PackedScene" uid="uid://dokju11sty1g1" path="res://scenes/ground.tscn" id="2_jyhfs"]
+[ext_resource type="PackedScene" uid="uid://b7u83r7octxye" path="res://scenes/player.tscn" id="3_tbgi4"]
+
+[node name="Node2D" type="Node2D"]
+
+[node name="ParallaxBackground" parent="." instance=ExtResource("1_sugp2")]
+
+[node name="Ground" parent="." instance=ExtResource("2_jyhfs")]
+
+[node name="Player" parent="." instance=ExtResource("3_tbgi4")]
+position = Vector2(55, 502)
+
+[node name="Camera2D" type="Camera2D" parent="Player"]
+position = Vector2(521, -174)
+offset = Vector2(-28.815, -3.005)
+position_smoothing_enabled = true
+
+[node name="GroundManager" type="Node2D" parent="."]

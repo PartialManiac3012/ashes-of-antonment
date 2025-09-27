@@ -1,0 +1,20 @@
+[gd_scene load_steps=2 format=3 uid="uid://pcgtrcdcb47i"]
+
+[ext_resource type="Script" uid="uid://dm4o76wr1sq4s" path="res://scenes/end_screen.gd" id="1_qfurf"]
+
+[node name="EndScreen" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_qfurf")
+
+[node name="Label" type="Label" parent="."]
+layout_mode = 0
+offset_left = 172.0
+offset_top = 267.0
+offset_right = 1009.0
+offset_bottom = 628.0
+theme_override_font_sizes/font_size = 40
+text = "You Sacrificed yourself for the better good !"
+horizontal_alignment = 1
